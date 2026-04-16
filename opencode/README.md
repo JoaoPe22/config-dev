@@ -1,7 +1,7 @@
 ### ESTE ARQUIVO NÃO FAZ PARTE DA CONFIGURAÇÃO DO OPENCODE, APENAS UM PASSO A PASSO PARA CONFIGURAÇÃO.
 ### ESSAS CONFIGURAÇÕES TEM POR OBJETIVO TORNAR SUAS CONSULTAS E DESENVOLVIMENTO MAIS EFICIENTES E OBJETIVAS. 
 ============================================================================================
-#OPENCODE
+# OPENCODE
 
 ## Configuração
 1. Instale o opencode através do link:
