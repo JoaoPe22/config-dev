@@ -1,0 +1,35 @@
+# Dependências do Projeto
+
+## dependencies
+
+- `@bprogress/next`: `3.2.12`
+- `class-variance-authority`: `0.7.1`
+- `clsx`: `2.1.1`
+- `lucide-react`: `0.575.0`
+- `next`: `16.2.1`
+- `next-themes`: `0.4.6`
+- `radix-ui`: `1.4.3`
+- `react`: `19.2.4`
+- `react-dom`: `19.2.4`
+- `sonner`: `2.0.7`
+- `tailwind-merge`: `3.5.0`
+
+## devDependencies
+
+- `@eslint/js`: `9.39.3`
+- `@tailwindcss/postcss`: `4`
+- `@types/node`: `20`
+- `@types/react`: `19.2.14`
+- `@types/react-dom`: `19.2.3`
+- `eslint`: `9.39.3`
+- `eslint-config-next`: `16.2.1`
+- `eslint-plugin-import`: `2.32.0`
+- `eslint-plugin-simple-import-sort`: `12.1.1`
+- `globals`: `17.4.0`
+- `neostandard`: `0.13.0`
+- `prettier`: `3.8.1`
+- `prettier-plugin-tailwindcss`: `0.7.2`
+- `shadcn`: `3.8.5`
+- `tailwindcss`: `4`
+- `tw-animate-css`: `1.4.0`
+- `typescript`: `5`
