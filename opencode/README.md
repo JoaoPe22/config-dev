@@ -2,6 +2,7 @@
 ### ESSAS CONFIGURAÇÕES TEM POR OBJETIVO TORNAR SUAS CONSULTAS E DESENVOLVIMENTO MAIS EFICIENTES E OBJETIVAS. 
 ============================================================================================
 # OPENCODE
+OpenCode é um agente de codificação de código aberto (open-source) com IA que funciona no terminal, desktop ou IDE, permitindo criar e editar arquivos, analisar tecnologias de projetos e conectar-se a múltiplos modelos LLM (GPT, Claude, Gemini, locais). Ele oferece uma interface unificada, "plan" e "build" modes, e recursos como arrastar imagens para o prompt e compartilhamento de sessões.
 
 ## Configuração
 1. Instale o opencode através do link:
